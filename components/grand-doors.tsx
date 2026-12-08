@@ -3,17 +3,19 @@
 import {useLayoutEffect, useRef} from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {usePathname} from "next/navigation";
+import {useSelectedLayoutSegment} from "next/navigation";
 import {HouseIcon} from "@/components/house-icon";
 import {mountGrandDoors} from "@/lib/grand-doors";
 
 export default function GrandDoors() {
-  const path = usePathname();
+  // Vercel can prerender the root as /index. Use the route tree so the
+  // server and the browser agree on the entrance before hydration.
+  const isHome = useSelectedLayoutSegment() === null;
   const entrance = useRef<HTMLElement>(null);
   const arrivedFromInside = useRef(false);
 
   useLayoutEffect(() => {
-    if (path !== "/") {
+    if (!isHome) {
       arrivedFromInside.current = true;
       return;
     }
@@ -25,9 +27,9 @@ export default function GrandDoors() {
       return;
     }
     return mountGrandDoors();
-  }, [path]);
+  }, [isHome]);
 
-  if (path !== "/") return null;
+  if (!isHome) return null;
   return (
     <section ref={entrance} className="entry" aria-label="Wejście do domu aukcyjnego">
       <div className="theatre" aria-hidden="true">
