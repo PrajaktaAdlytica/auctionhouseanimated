@@ -1,0 +1,578 @@
+[
+  {
+    "id": "01-home-hero",
+    "route": "/",
+    "role": "Panoramic hero; text left, jewellery right",
+    "primary": true,
+    "master": "assets/masters/01-home-hero.jpg",
+    "width": 1672,
+    "height": 941,
+    "alt_pl": "Ilustracyjna kompozycja klejnotów ze szmaragdem i niebieskim kamieniem na ciemnym tle.",
+    "source": "New standalone AI image generated for this handoff.",
+    "target_native_width_px": 2400,
+    "recommended_max_css_width_1x": 1440,
+    "release_note": "Native width is below the 2400px large-screen target. Approve at 1440px; replace with a larger native photograph for high-DPI wide hero.",
+    "variants": [
+      {
+        "path": "assets/web/01-home-hero-480w.webp",
+        "width": 480,
+        "height": 270,
+        "bytes": 23034
+      },
+      {
+        "path": "assets/web/01-home-hero-768w.webp",
+        "width": 768,
+        "height": 432,
+        "bytes": 52442
+      },
+      {
+        "path": "assets/web/01-home-hero-1200w.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 110682
+      },
+      {
+        "path": "assets/web/01-home-hero-1600w.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 167996
+      },
+      {
+        "path": "assets/web/01-home-hero-1672w.webp",
+        "width": 1672,
+        "height": 941,
+        "bytes": 179254
+      }
+    ]
+  },
+  {
+    "id": "02-about-editorial",
+    "route": "/o-nas",
+    "role": "Editorial photo next to philosophy text",
+    "primary": true,
+    "master": "assets/masters/02-about-editorial.jpg",
+    "width": 758,
+    "height": 320,
+    "alt_pl": "Naszyjnik i pierścionki na ciemnym aksamicie – ilustracja wizerunkowa.",
+    "source": "Previously generated AI six-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 700,
+    "release_note": "Approve for preview; replace with higher-native-resolution editorial image for Retina.",
+    "variants": [
+      {
+        "path": "assets/web/02-about-editorial-480w.webp",
+        "width": 480,
+        "height": 203,
+        "bytes": 28832
+      },
+      {
+        "path": "assets/web/02-about-editorial-758w.webp",
+        "width": 758,
+        "height": 320,
+        "bytes": 56434
+      }
+    ]
+  },
+  {
+    "id": "03-gemstones-overview",
+    "route": "/kamienie-szlachetne",
+    "role": "Category overview and home teaser; not a new hero on slide 3",
+    "primary": true,
+    "master": "assets/masters/03-gemstones-overview.jpg",
+    "width": 819,
+    "height": 453,
+    "alt_pl": "Ilustracyjne czerwony, niebieski i zielony kamień szlifowany.",
+    "source": "Previously generated AI four-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 700,
+    "release_note": "For home teaser or editorial supplement; do not replace the three-card layout on route 03.",
+    "variants": [
+      {
+        "path": "assets/web/03-gemstones-overview-480w.webp",
+        "width": 480,
+        "height": 265,
+        "bytes": 18988
+      },
+      {
+        "path": "assets/web/03-gemstones-overview-768w.webp",
+        "width": 768,
+        "height": 425,
+        "bytes": 37076
+      },
+      {
+        "path": "assets/web/03-gemstones-overview-819w.webp",
+        "width": 819,
+        "height": 453,
+        "bytes": 40448
+      }
+    ]
+  },
+  {
+    "id": "04-high-jewellery-necklace",
+    "route": "/high-jewellery",
+    "role": "Main wide gallery photograph",
+    "primary": true,
+    "master": "assets/masters/04-high-jewellery-necklace.jpg",
+    "width": 758,
+    "height": 504,
+    "alt_pl": "Ilustracyjny naszyjnik i pierścionek z niebieskimi kamieniami.",
+    "source": "Previously generated AI four-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 700,
+    "release_note": "Replace with native high-resolution photography before large/Retina display.",
+    "variants": [
+      {
+        "path": "assets/web/04-high-jewellery-necklace-480w.webp",
+        "width": 480,
+        "height": 319,
+        "bytes": 22032
+      },
+      {
+        "path": "assets/web/04-high-jewellery-necklace-758w.webp",
+        "width": 758,
+        "height": 504,
+        "bytes": 44034
+      }
+    ]
+  },
+  {
+    "id": "05-historic-art-deco",
+    "route": "/bizuteria-historyczna",
+    "role": "Editorial image for historical jewellery",
+    "primary": true,
+    "master": "assets/masters/05-historic-art-deco.jpg",
+    "width": 820,
+    "height": 459,
+    "alt_pl": "Ilustracja broszy i pierścionka inspirowanych stylistyką art déco.",
+    "source": "Previously generated AI four-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 700,
+    "release_note": "AI illustration; no age, provenance or attribution may be asserted.",
+    "variants": [
+      {
+        "path": "assets/web/05-historic-art-deco-480w.webp",
+        "width": 480,
+        "height": 269,
+        "bytes": 26656
+      },
+      {
+        "path": "assets/web/05-historic-art-deco-768w.webp",
+        "width": 768,
+        "height": 430,
+        "bytes": 57106
+      },
+      {
+        "path": "assets/web/05-historic-art-deco-820w.webp",
+        "width": 820,
+        "height": 459,
+        "bytes": 63024
+      }
+    ]
+  },
+  {
+    "id": "06-auctions-catalogue",
+    "route": "/aukcje",
+    "role": "Auction empty-state editorial catalogue",
+    "primary": true,
+    "master": "assets/masters/06-auctions-catalogue.jpg",
+    "width": 758,
+    "height": 343,
+    "alt_pl": "Otwarty katalog z ilustracjami biżuterii, nie rzeczywisty katalog aukcji.",
+    "source": "Previously generated AI six-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 700,
+    "release_note": "Replace with authentic auction photography when event is confirmed.",
+    "variants": [
+      {
+        "path": "assets/web/06-auctions-catalogue-480w.webp",
+        "width": 480,
+        "height": 217,
+        "bytes": 23436
+      },
+      {
+        "path": "assets/web/06-auctions-catalogue-758w.webp",
+        "width": 758,
+        "height": 343,
+        "bytes": 46310
+      }
+    ]
+  },
+  {
+    "id": "07-sell-consignment",
+    "route": "/sprzedaj-z-nami",
+    "role": "Dark editorial panel for consignment",
+    "primary": true,
+    "master": "assets/masters/07-sell-consignment.jpg",
+    "width": 758,
+    "height": 343,
+    "alt_pl": "Dłonie w rękawiczkach prezentujące ilustracyjny pierścionek w pudełku.",
+    "source": "Previously generated AI six-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 700,
+    "release_note": "Illustrative handling scene; no claim about actual staff.",
+    "variants": [
+      {
+        "path": "assets/web/07-sell-consignment-480w.webp",
+        "width": 480,
+        "height": 217,
+        "bytes": 15656
+      },
+      {
+        "path": "assets/web/07-sell-consignment-758w.webp",
+        "width": 758,
+        "height": 343,
+        "bytes": 31826
+      }
+    ]
+  },
+  {
+    "id": "08-buy-collecting",
+    "route": "/kupuj-z-nami",
+    "role": "Collecting editorial photograph",
+    "primary": true,
+    "master": "assets/masters/08-buy-collecting.jpg",
+    "width": 820,
+    "height": 459,
+    "alt_pl": "Ilustracyjna biżuteria z geometryczną broszą i zielonym kamieniem.",
+    "source": "Previously generated AI four-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 700,
+    "release_note": "Replace with larger native image if displayed above 700 CSS px.",
+    "variants": [
+      {
+        "path": "assets/web/08-buy-collecting-480w.webp",
+        "width": 480,
+        "height": 269,
+        "bytes": 24144
+      },
+      {
+        "path": "assets/web/08-buy-collecting-768w.webp",
+        "width": 768,
+        "height": 430,
+        "bytes": 52772
+      },
+      {
+        "path": "assets/web/08-buy-collecting-820w.webp",
+        "width": 820,
+        "height": 459,
+        "bytes": 57436
+      }
+    ]
+  },
+  {
+    "id": "09-expertise-loupe",
+    "route": "/ekspertyza",
+    "role": "Gemmological examination illustration",
+    "primary": true,
+    "master": "assets/masters/09-expertise-loupe.jpg",
+    "width": 758,
+    "height": 338,
+    "alt_pl": "Ilustracja oględzin niebieskiego kamienia przy użyciu pęsety i lupy.",
+    "source": "Previously generated AI six-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 700,
+    "release_note": "Do not identify the setting as an actual CARAT&CO. laboratory.",
+    "variants": [
+      {
+        "path": "assets/web/09-expertise-loupe-480w.webp",
+        "width": 480,
+        "height": 214,
+        "bytes": 15326
+      },
+      {
+        "path": "assets/web/09-expertise-loupe-758w.webp",
+        "width": 758,
+        "height": 338,
+        "bytes": 28862
+      }
+    ]
+  },
+  {
+    "id": "10-contact-detail",
+    "route": "/kontakt",
+    "role": "Discreet still life beside contact form",
+    "primary": true,
+    "master": "assets/masters/10-contact-detail.jpg",
+    "width": 758,
+    "height": 505,
+    "alt_pl": "Ilustracyjny niebieski kamień w pudełku i detal naszyjnika.",
+    "source": "Previously generated AI four-panel source, individual native crop.",
+    "target_native_width_px": 1600,
+    "recommended_max_css_width_1x": 760,
+    "release_note": "Do not suggest the photo is the company premises.",
+    "variants": [
+      {
+        "path": "assets/web/10-contact-detail-480w.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 12876
+      },
+      {
+        "path": "assets/web/10-contact-detail-758w.webp",
+        "width": 758,
+        "height": 505,
+        "bytes": 25218
+      }
+    ]
+  },
+  {
+    "id": "03-gallery-ruby",
+    "route": "/kamienie-szlachetne",
+    "role": "Individual light-background gemstone card",
+    "primary": false,
+    "master": "assets/masters/03-gallery-ruby.jpg",
+    "width": 900,
+    "height": 630,
+    "alt_pl": "Ilustracyjny czerwony kamień o szlifie poduszkowym.",
+    "source": "Previously generated AI crop isolated on ivory canvas; gemstone itself was resampled from a smaller crop.",
+    "target_native_width_px": 1000,
+    "recommended_max_css_width_1x": 400,
+    "release_note": "Concept only: composited and interpolated detail. Replace with true native macro photography for Tier 1 production.",
+    "variants": [
+      {
+        "path": "assets/web/03-gallery-ruby-480w.webp",
+        "width": 480,
+        "height": 336,
+        "bytes": 8068
+      },
+      {
+        "path": "assets/web/03-gallery-ruby-768w.webp",
+        "width": 768,
+        "height": 538,
+        "bytes": 13554
+      },
+      {
+        "path": "assets/web/03-gallery-ruby-900w.webp",
+        "width": 900,
+        "height": 630,
+        "bytes": 16668
+      }
+    ]
+  },
+  {
+    "id": "03-gallery-sapphire",
+    "route": "/kamienie-szlachetne",
+    "role": "Individual light-background gemstone card",
+    "primary": false,
+    "master": "assets/masters/03-gallery-sapphire.jpg",
+    "width": 900,
+    "height": 630,
+    "alt_pl": "Ilustracyjny niebieski kamień o szlifie owalnym.",
+    "source": "Previously generated AI crop isolated on ivory canvas; gemstone itself was resampled from a smaller crop.",
+    "target_native_width_px": 1000,
+    "recommended_max_css_width_1x": 400,
+    "release_note": "Concept only: composited and interpolated detail. Replace with true native macro photography for Tier 1 production.",
+    "variants": [
+      {
+        "path": "assets/web/03-gallery-sapphire-480w.webp",
+        "width": 480,
+        "height": 336,
+        "bytes": 9704
+      },
+      {
+        "path": "assets/web/03-gallery-sapphire-768w.webp",
+        "width": 768,
+        "height": 538,
+        "bytes": 16062
+      },
+      {
+        "path": "assets/web/03-gallery-sapphire-900w.webp",
+        "width": 900,
+        "height": 630,
+        "bytes": 19138
+      }
+    ]
+  },
+  {
+    "id": "03-gallery-emerald",
+    "route": "/kamienie-szlachetne",
+    "role": "Individual light-background gemstone card",
+    "primary": false,
+    "master": "assets/masters/03-gallery-emerald.jpg",
+    "width": 900,
+    "height": 630,
+    "alt_pl": "Ilustracyjny zielony kamień o szlifie schodkowym.",
+    "source": "Previously generated AI crop isolated on ivory canvas; gemstone itself was resampled from a smaller crop.",
+    "target_native_width_px": 1000,
+    "recommended_max_css_width_1x": 400,
+    "release_note": "Concept only: composited and interpolated detail. Replace with true native macro photography for Tier 1 production.",
+    "variants": [
+      {
+        "path": "assets/web/03-gallery-emerald-480w.webp",
+        "width": 480,
+        "height": 336,
+        "bytes": 11012
+      },
+      {
+        "path": "assets/web/03-gallery-emerald-768w.webp",
+        "width": 768,
+        "height": 538,
+        "bytes": 18858
+      },
+      {
+        "path": "assets/web/03-gallery-emerald-900w.webp",
+        "width": 900,
+        "height": 630,
+        "bytes": 22794
+      }
+    ]
+  },
+  {
+    "id": "04-gallery-ring",
+    "route": "/high-jewellery",
+    "role": "Portrait detail card",
+    "primary": false,
+    "master": "assets/masters/04-gallery-ring.jpg",
+    "width": 286,
+    "height": 263,
+    "alt_pl": "Ilustracyjny pierścionek z niebieskim kamieniem.",
+    "source": "Previously generated AI source, individual native crop.",
+    "target_native_width_px": 1000,
+    "recommended_max_css_width_1x": 260,
+    "release_note": "Low native detail; must be replaced for production at desktop sizes.",
+    "variants": [
+      {
+        "path": "assets/web/04-gallery-ring-286w.webp",
+        "width": 286,
+        "height": 263,
+        "bytes": 14554
+      }
+    ]
+  },
+  {
+    "id": "04-gallery-bracelet",
+    "route": "/high-jewellery",
+    "role": "Portrait/detail card",
+    "primary": false,
+    "master": "assets/masters/04-gallery-bracelet.jpg",
+    "width": 422,
+    "height": 263,
+    "alt_pl": "Ilustracyjna bransoleta z jasnymi kamieniami.",
+    "source": "Previously generated AI source, individual native crop.",
+    "target_native_width_px": 1000,
+    "recommended_max_css_width_1x": 260,
+    "release_note": "Low native detail; must be replaced for production at desktop sizes.",
+    "variants": [
+      {
+        "path": "assets/web/04-gallery-bracelet-422w.webp",
+        "width": 422,
+        "height": 263,
+        "bytes": 15100
+      }
+    ]
+  },
+  {
+    "id": "01-home-mobile",
+    "route": "/",
+    "role": "Mobile hero portrait; text in separate dark block",
+    "primary": false,
+    "master": "assets/masters/01-home-mobile.jpg",
+    "width": 853,
+    "height": 941,
+    "alt_pl": "Ilustracyjny szmaragd w ozdobnej broszy oraz niebieski kamień w pudełku.",
+    "source": "New standalone AI image, art-directed right-side crop.",
+    "target_native_width_px": 1080,
+    "recommended_max_css_width_1x": 430,
+    "release_note": "Use at 430 CSS px or below; replace with larger native crop for Retina if required.",
+    "variants": [
+      {
+        "path": "assets/web/01-home-mobile-480w.webp",
+        "width": 480,
+        "height": 530,
+        "bytes": 68072
+      },
+      {
+        "path": "assets/web/01-home-mobile-768w.webp",
+        "width": 768,
+        "height": 847,
+        "bytes": 141028
+      },
+      {
+        "path": "assets/web/01-home-mobile-853w.webp",
+        "width": 853,
+        "height": 941,
+        "bytes": 161350
+      }
+    ]
+  },
+  {
+    "id": "01-emerald",
+    "route": "/",
+    "role": "Emerald Nocturne panoramic hero",
+    "primary": true,
+    "master": "emerald-master.png",
+    "width": 1876,
+    "height": 838,
+    "alt_pl": "Ilustracja pierścionka ze szmaragdem i diamentami na zielonym aksamicie.",
+    "source": "AI-generated editorial illustration for the Emerald Nocturne proposal.",
+    "target_native_width_px": 2400,
+    "recommended_max_css_width_1x": 1876,
+    "release_note": "Review image only. Obtain approval for use or replace with final photography before launch.",
+    "variants": [
+      {
+        "path": "assets/web/01-emerald-900w.webp",
+        "width": 900,
+        "height": 402,
+        "bytes": 45502
+      },
+      {
+        "path": "assets/web/01-emerald-1200w.webp",
+        "width": 1200,
+        "height": 536,
+        "bytes": 71620
+      },
+      {
+        "path": "assets/web/01-emerald-1440w.webp",
+        "width": 1440,
+        "height": 643,
+        "bytes": 96164
+      },
+      {
+        "path": "assets/web/01-emerald-1600w.webp",
+        "width": 1600,
+        "height": 715,
+        "bytes": 110502
+      },
+      {
+        "path": "assets/web/01-emerald-1876w.webp",
+        "width": 1876,
+        "height": 838,
+        "bytes": 137790
+      }
+    ]
+  },
+  {
+    "id": "01-emerald-mobile",
+    "route": "/",
+    "role": "Phone crop of the emerald ring",
+    "primary": false,
+    "master": "emerald-master.png",
+    "width": 1007,
+    "height": 838,
+    "alt_pl": "Ilustracja pierścionka ze szmaragdem i diamentami na zielonym aksamicie.",
+    "source": "AI-generated editorial illustration for the Emerald Nocturne proposal.",
+    "target_native_width_px": 1000,
+    "recommended_max_css_width_1x": 767,
+    "release_note": "Review image only. Obtain approval for use or replace with final photography before launch.",
+    "variants": [
+      {
+        "path": "assets/web/01-emerald-mobile-480w.webp",
+        "width": 480,
+        "height": 399,
+        "bytes": 40788
+      },
+      {
+        "path": "assets/web/01-emerald-mobile-768w.webp",
+        "width": 768,
+        "height": 639,
+        "bytes": 85004
+      },
+      {
+        "path": "assets/web/01-emerald-mobile-1007w.webp",
+        "width": 1007,
+        "height": 838,
+        "bytes": 128350
+      }
+    ]
+  }
+]

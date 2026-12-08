@@ -1,0 +1,352 @@
+{
+  "locale": "pl-PL",
+  "brand": "CARAT&CO.",
+  "brand_descriptor": "DOM AUKCYJNY",
+  "nav": [
+    {
+      "label": "O nas",
+      "href": "/o-nas"
+    },
+    {
+      "label": "Kamienie szlachetne",
+      "href": "/kamienie-szlachetne"
+    },
+    {
+      "label": "High Jewellery",
+      "href": "/high-jewellery"
+    },
+    {
+      "label": "Biżuteria historyczna",
+      "href": "/bizuteria-historyczna"
+    },
+    {
+      "label": "Aukcje",
+      "href": "/aukcje"
+    },
+    {
+      "label": "Sprzedaj z nami",
+      "href": "/sprzedaj-z-nami"
+    },
+    {
+      "label": "Kupuj z nami",
+      "href": "/kupuj-z-nami"
+    },
+    {
+      "label": "Ekspertyza",
+      "href": "/ekspertyza"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/kontakt"
+    }
+  ],
+  "pages": [
+    {
+      "id": "01",
+      "route": "/",
+      "nav_pl": "Strona główna",
+      "page_en": "Home",
+      "layout_en": "Emerald Nocturne. The responsive ring hero and two actions lead directly into the ivory collection gallery. Each image and caption form a single link. The historical jewellery feature spans the tablet layout.",
+      "copy_pl": [
+        "CARAT&CO.  /  DOM AUKCYJNY",
+        "Wyjątkowe klejnoty.\nPonadczasowa wartość.",
+        "Kolorowe kamienie szlachetne, High Jewellery\noraz biżuteria historyczna.",
+        "Nadchodzące aukcje  →",
+        "Zgłoś przedmiot  →",
+        "NASZA SPECJALIZACJA",
+        "Informacje o najbliższych aukcjach  →",
+        "Kamienie szlachetne",
+        "Rzadkość i indywidualny charakter.",
+        "Poznaj specjalizację  →",
+        "High Jewellery",
+        "Kunszt, materiały i forma.",
+        "Poznaj specjalizację  →",
+        "Biżuteria historyczna",
+        "Klejnoty z historią.",
+        "Poznaj specjalizację  →"
+      ],
+      "cta_routes": {
+        "Nadchodzące aukcje": "/aukcje",
+        "Zgłoś przedmiot": "/sprzedaj-z-nami",
+        "Informacje o najbliższych aukcjach": "/aukcje",
+        "Poznaj specjalizację (card 1)": "/kamienie-szlachetne",
+        "Poznaj specjalizację (card 2)": "/high-jewellery",
+        "Poznaj specjalizację (card 3)": "/bizuteria-historyczna"
+      },
+      "asset_ids": [
+        "01-emerald",
+        "01-emerald-mobile"
+      ]
+    },
+    {
+      "id": "02",
+      "route": "/o-nas",
+      "nav_pl": "O nas",
+      "page_en": "About the auction house",
+      "layout_en": "Centered editorial opening with eyebrow, H1 and standfirst. Two-column photo/text feature with a generous gutter. Three equal-width numbered philosophy pillars below. Do not add portraits, founding dates or credentials unless supplied and verified.",
+      "copy_pl": [
+        "O DOMU AUKCYJNYM",
+        "Wyjątkowość nie jest przypadkiem.",
+        "Klejnoty, których charakter wynika z jakości, kunsztu, rzadkości i historii.",
+        "NASZA FILOZOFIA",
+        "Przedmiot w centrum uwagi",
+        "CARAT&CO. to dom aukcyjny skoncentrowany na kolorowych kamieniach szlachetnych oraz ekskluzywnej i historycznej biżuterii. Tworzymy przestrzeń dla kolekcjonerów i miłośników jubilerstwa.",
+        "Łączymy wrażliwość na piękno z uważną oceną materiału, wykonania i dostępnych informacji o pochodzeniu.",
+        "01",
+        "Selekcja",
+        "Jakość, rzadkość i indywidualny charakter.",
+        "02",
+        "Wiedza",
+        "Cechy gemmologiczne i warsztat jubilerski.",
+        "03",
+        "Przejrzystość",
+        "Rzetelna prezentacja i jasne warunki udziału.",
+        "Poznaj naszą specjalizację  →"
+      ],
+      "cta_routes": {
+        "Poznaj naszą specjalizację": "/kamienie-szlachetne"
+      },
+      "asset_ids": [
+        "02-about-editorial"
+      ]
+    },
+    {
+      "id": "03",
+      "route": "/kamienie-szlachetne",
+      "nav_pl": "Kamienie szlachetne",
+      "page_en": "Colored gemstones",
+      "layout_en": "Ivory or warm paper gallery; H1 and lead above three equal cards with separate images, labels and descriptions. Show evaluation criteria and CTA below a rule. Keep risk statement visible. Overview image is for the home tile; use separate gallery assets here. No fictional lots or valuations.",
+      "copy_pl": [
+        "KAMIENIE KOLOROWE",
+        "Rzadkość zapisana w kolorze.",
+        "Rubiny, szafiry, szmaragdy i inne kamienie o szczególnych walorach kolekcjonerskich fascynują intensywnością barw, niepowtarzalnością i naturalnym pięknem.",
+        "Rubiny",
+        "Głębia czerwieni i charakter barwy.",
+        "Szafiry",
+        "Bogactwo odcieni i przejrzystość.",
+        "Szmaragdy",
+        "Indywidualność koloru i struktury.",
+        "Co decyduje o charakterze kamienia?",
+        "Barwa, czystość, masa, szlif, modyfikacje oraz dostępne informacje o pochodzeniu.",
+        "Zgłoś kamień do oceny  →",
+        "Ilustracje poglądowe. Zakup kamieni nie gwarantuje zysku; ich wartość i płynność mogą się zmieniać."
+      ],
+      "cta_routes": {
+        "Zgłoś kamień do oceny": "/sprzedaj-z-nami"
+      },
+      "asset_ids": [
+        "03-gemstones-overview",
+        "03-gallery-ruby",
+        "03-gallery-sapphire",
+        "03-gallery-emerald"
+      ]
+    },
+    {
+      "id": "04",
+      "route": "/high-jewellery",
+      "nav_pl": "High Jewellery",
+      "page_en": "High Jewellery",
+      "layout_en": "Asymmetric editorial gallery: large necklace image and two smaller detail images. Match image heights, align labels; use object-fit: contain if a crop hides the item. On mobile, show one full-width image per card. Maintain restrained ivory background, explanatory text and CTA.",
+      "copy_pl": [
+        "HIGH JEWELLERY",
+        "Kunszt, który wykracza poza modę.",
+        "Najwyższej klasy jubilerstwo to spotkanie wyobraźni projektanta, precyzji wykonania i niezwykłych materiałów.",
+        "Naszyjniki",
+        "Pierścionki",
+        "Bransolety",
+        "W centrum naszej uwagi pozostają jakość wykonania, autentyczność i indywidualność projektu – od wyrazistych form po dopracowane detale.",
+        "Zgłoś biżuterię do oceny  →",
+        "Ilustracje kategorii – nie aktualna oferta aukcyjna."
+      ],
+      "cta_routes": {
+        "Zgłoś biżuterię do oceny": "/sprzedaj-z-nami"
+      },
+      "asset_ids": [
+        "04-high-jewellery-necklace",
+        "04-gallery-ring",
+        "04-gallery-bracelet"
+      ]
+    },
+    {
+      "id": "05",
+      "route": "/bizuteria-historyczna",
+      "nav_pl": "Biżuteria historyczna",
+      "page_en": "Historic jewellery",
+      "layout_en": "Magazine layout: large historical-style image on left, editorial text on right; three educational style labels below. Keep the illustrative caption attached to the image. No claims of actual age or named designer without documentation. Mobile: H1, image, copy, era labels.",
+      "copy_pl": [
+        "BIŻUTERIA HISTORYCZNA",
+        "Piękno, które\nprzetrwało epoki.",
+        "Biżuteria historyczna jest świadectwem zmieniających się stylów, obyczajów i tradycji jubilerskich. Jej forma zachowuje ślady minionych epok – od subtelnych ornamentów po geometryczne kompozycje art déco.",
+        "Znaczenie mają wiek, stylistyka, technika wykonania, stan zachowania i udokumentowana historia przedmiotu.",
+        "Zgłoś biżuterię historyczną  →",
+        "Ilustracja inspirowana stylistyką art déco.",
+        "Belle Époque",
+        "Lekkość formy i finezyjne ornamenty.",
+        "Art Nouveau",
+        "Organiczne linie i motywy natury.",
+        "Art Déco",
+        "Geometria, kontrast i precyzja."
+      ],
+      "cta_routes": {
+        "Zgłoś biżuterię historyczną": "/sprzedaj-z-nami"
+      },
+      "asset_ids": [
+        "05-historic-art-deco"
+      ]
+    },
+    {
+      "id": "06",
+      "route": "/aukcje",
+      "nav_pl": "Aukcje",
+      "page_en": "Upcoming auctions",
+      "layout_en": "Event-oriented layout: page heading and lead, catalogue image with ivory empty-state panel. Show confirmed events only; display current empty-state copy when no approved event exists. A real catalogue PDF button appears only when a validated accessible PDF is available. Link to buyer and seller guidance.",
+      "copy_pl": [
+        "KALENDARZ I KATALOGI",
+        "Nadchodzące aukcje",
+        "Odkrywaj wyjątkowe przedmioty i poznawaj ich charakter przed podjęciem decyzji o udziale w licytacji.",
+        "AKTUALNOŚCI AUKCYJNE",
+        "Kolejne wydarzenia",
+        "Informacje o terminach nadchodzących aukcji i katalogach pojawią się w tej sekcji po ich potwierdzeniu.",
+        "Zapytaj o najbliższą aukcję  →",
+        "Wizerunkowa ilustracja katalogu – nie rzeczywisty katalog aukcji.",
+        "Chcą Państwo wziąć udział w aukcji?",
+        "Poznaj zasady uczestnictwa  →",
+        "Zgłoś przedmiot do sprzedaży  →"
+      ],
+      "cta_routes": {
+        "Zapytaj o najbliższą aukcję": "/kontakt?temat=aukcje",
+        "Poznaj zasady uczestnictwa": "/kupuj-z-nami",
+        "Zgłoś przedmiot do sprzedaży": "/sprzedaj-z-nami"
+      },
+      "asset_ids": [
+        "06-auctions-catalogue"
+      ]
+    },
+    {
+      "id": "07",
+      "route": "/sprzedaj-z-nami",
+      "nav_pl": "Sprzedaj z nami",
+      "page_en": "Sell with us",
+      "layout_en": "Dark split hero (text left, gloved handling image right), followed by an ivory numbered three-step process. High-contrast primary CTA, no claim of guaranteed sale or free valuation. Use contact query parameter to preselect selling; attachments are not included in base scope.",
+      "copy_pl": [
+        "DLA WŁAŚCICIELI I KOLEKCJONERÓW",
+        "Nadaj wyjątkowym\nprzedmiotom nowy rozdział.",
+        "Jeśli rozważają Państwo sprzedaż kamieni szlachetnych lub biżuterii, zapraszamy do indywidualnego kontaktu. Pierwszym krokiem jest poznanie przedmiotu oraz dostępnej dokumentacji.",
+        "Zgłoś przedmiot  →",
+        "JAK WYGLĄDA WSPÓŁPRACA",
+        "01",
+        "Zgłoszenie",
+        "Przygotuj zdjęcia, krótki opis oraz posiadane dokumenty.",
+        "02",
+        "Ocena",
+        "Omawiamy cechy przedmiotu i ewentualną dalszą weryfikację.",
+        "03",
+        "Warunki",
+        "Jeśli przedmiot kwalifikuje się do sprzedaży, uzgadniamy jej możliwy sposób.",
+        "Indywidualny kontakt  ·  Dyskrecja  ·  Przejrzyste uzgodnienia"
+      ],
+      "cta_routes": {
+        "Zgłoś przedmiot": "/kontakt?temat=sprzedaz"
+      },
+      "asset_ids": [
+        "07-sell-consignment"
+      ]
+    },
+    {
+      "id": "08",
+      "route": "/kupuj-z-nami",
+      "nav_pl": "Kupuj z nami",
+      "page_en": "Buy with us",
+      "layout_en": "Light editorial split with collection photo and buyer narrative; practical three-step guide below. Show auction catalogue links only for confirmed events; avoid fictional prices, bidding or registration functionality. Do not embed auction terms that have not been approved.",
+      "copy_pl": [
+        "DLA KOLEKCJONERÓW",
+        "Odkryj przedmioty,\nktóre mają znaczenie.",
+        "Aukcja pozwala poznawać niezwykłe okazy i rozwijać własną kolekcję. Przed decyzją zachęcamy do zapoznania się z katalogiem, opisem przedmiotu i dostępną dokumentacją.",
+        "Zobacz aukcje  →",
+        "Zapytaj o udział  →",
+        "Ilustracja wizerunkowa.",
+        "PRZED UDZIAŁEM W AUKCJI",
+        "01",
+        "Poznaj",
+        "Przejrzyj katalog i wybierz obiekty odpowiadające Państwa zainteresowaniom.",
+        "02",
+        "Sprawdź",
+        "Zapoznaj się z opisem, dokumentacją i stanem przedmiotu. W razie pytań skontaktuj się z nami.",
+        "03",
+        "Weź udział",
+        "Sprawdź warunki udziału, rozliczenia, opłaty i sposób odbioru przedmiotu.",
+        "Szczegółowe zasady obowiązujące dla danego wydarzenia zostaną udostępnione wraz z informacjami o aukcji."
+      ],
+      "cta_routes": {
+        "Zobacz aukcje": "/aukcje",
+        "Zapytaj o udział": "/kontakt?temat=zakup"
+      },
+      "asset_ids": [
+        "08-buy-collecting"
+      ]
+    },
+    {
+      "id": "09",
+      "route": "/ekspertyza",
+      "nav_pl": "Ekspertyza",
+      "page_en": "Expertise and certification",
+      "layout_en": "Private Atelier review. Image and heading paired on green, followed by the supplied illustration caption, three principles and the documentation caveat.",
+      "copy_pl": [
+        "EKSPERTYZA I CERTYFIKACJA",
+        "Wartość zaczyna się od wiedzy.",
+        "Świadomy wybór wymaga zrozumienia cech, które odróżniają dany przedmiot od innych.",
+        "Ilustracja procesu oceny gemmologicznej.",
+        "01",
+        "Cechy kamienia",
+        "Identyfikacja, masa, barwa, czystość, szlif i dostępne informacje o modyfikacjach.",
+        "02",
+        "Cechy biżuterii",
+        "Materiały, technika wykonania, stan zachowania, sygnatury i detale projektu.",
+        "03",
+        "Dokumentacja",
+        "Dostępne raporty, ekspertyzy oraz informacje o historii i pochodzeniu.",
+        "Zakres dokumentacji zależy od przedmiotu. Raport gemmologiczny nie jest gwarancją przyszłej ceny sprzedaży.",
+        "Porozmawiaj o dokumentacji  →"
+      ],
+      "cta_routes": {
+        "Porozmawiaj o dokumentacji": "/kontakt?temat=ekspertyza"
+      },
+      "asset_ids": [
+        "09-expertise-loupe"
+      ]
+    },
+    {
+      "id": "10",
+      "route": "/kontakt",
+      "nav_pl": "Kontakt",
+      "page_en": "Contact",
+      "layout_en": "Left column with introduction and illustrative still life, right with an outlined white contact form. On narrow screens show introduction then form then image. Real company details are inserted only after owner confirmation; no fictitious address, phone, e-mail or team.",
+      "copy_pl": [
+        "KONTAKT",
+        "Porozmawiajmy o\nwyjątkowych przedmiotach.",
+        "Zapraszamy do indywidualnego kontaktu w sprawie zakupu, sprzedaży, udziału w aukcjach oraz dokumentacji kamieni szlachetnych i biżuterii.",
+        "Ilustracja wizerunkowa.",
+        "Napisz do nas",
+        "Prosimy wskazać temat i krótko opisać Państwa potrzeby.",
+        "Imię i nazwisko",
+        "Imię i nazwisko",
+        "Adres e-mail *",
+        "Adres e-mail",
+        "Telefon (opcjonalnie)",
+        "Numer telefonu",
+        "Temat wiadomości *",
+        "Wybierz temat wiadomości  ▾",
+        "Wiadomość *",
+        "Prosimy opisać Państwa potrzeby…",
+        "Informacje o przetwarzaniu danych: Polityka prywatności.",
+        "Wyślij wiadomość  →"
+      ],
+      "cta_routes": {
+        "Wyślij wiadomość": "POST /api/contact"
+      },
+      "asset_ids": [
+        "10-contact-detail"
+      ]
+    }
+  ]
+}

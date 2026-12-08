@@ -1,0 +1,146 @@
+.inner { padding-block:var(--space) clamp(3.5rem,5vw,5rem); }
+.inner > .heading { margin-bottom:2.5rem; }
+.split { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:clamp(2.5rem,5vw,5rem); align-items:center; }
+.split figure img { width:100%; }
+.split .actions,.prose > .action { margin-top:1.7rem; }
+.prose p:not(.eyebrow),.inquiry > p:first-of-type { margin-top:1rem; }
+.prose .eyebrow + h2 { margin-top:.8rem; }
+.about > .heading { text-align:center; }
+.about .intro { margin-inline:auto; }
+.about .split picture { aspect-ratio:2; }
+.about .split img,.gemstones .gallery img,.jewellery .gallery img,
+.historical img,.auction-panel img,.consign img,.expertise img,.contact img {
+  height:100%; object-fit:cover;
+}
+.steps { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:var(--gap); list-style:none; padding:0; }
+.steps li { border-top:1px solid var(--rule); padding-top:1.4rem; }
+.step-heading { display:flex; align-items:center; gap:1.4rem; }
+.step-heading span { color:var(--bronze); font:400 clamp(2.4rem,3.8vw,4rem)/1 var(--serif); letter-spacing:-.04em; }
+.steps h2,.eras h2 { font-size:clamp(1.75rem,2.3vw,2.5rem); }
+.steps p { margin-top:.9rem; max-width:40ch; color:var(--muted); }
+.steps.pillars { border-top:1px solid var(--rule); padding-top:1.75rem; margin-top:2.5rem; }
+.steps.pillars li { border:0; padding-top:0; }
+.pillars .step-heading { display:block; }
+.pillars span,.knowledge span { font:700 .875rem/1.4 var(--sans); letter-spacing:.09em; }
+.pillars h2 { margin-top:.55rem; }
+.about > .action { margin-top:1.5rem; }
+.gemstones .gallery picture { aspect-ratio:1.78; }
+.jewellery .gallery { grid-template-columns:3fr 1fr 1fr; gap:1.55vw; }
+.jewellery .gallery picture { height:clamp(17rem,23.5vw,24rem); background:#180f09; }
+.jewellery .gallery section:nth-child(2) img { object-position:24% 50%; }
+.jewellery .gallery section:nth-child(3) img { object-position:25% 50%; }
+.callout,.auction-links,.eras,.buy .guide {
+  margin-top:2.5rem; padding-top:1.75rem; border-top:1px solid var(--rule);
+}
+.callout { display:flex; align-items:center; justify-content:space-between; gap:2rem; }
+.callout > p { max-width:70ch; }
+.callout > .action { flex-shrink:0; }
+.callout h2,.auction-links h2 { font-size:clamp(1.9rem,2.6vw,2.7rem); }
+.callout h2 + p { margin-top:.5rem; }
+.historical .split { grid-template-columns: .94fr 1.06fr; grid-template-areas:"photo title" "photo story"; align-items:start; grid-template-rows:auto 1fr; }
+.historical figure { grid-area:photo; }
+.historical picture { aspect-ratio:1.65; }
+.historical .heading { grid-area:title; }
+.historical .prose { grid-area:story; padding-top:.55rem; }
+.eras h2 { margin:0; }
+.auction-panel { display:grid; grid-template-columns:1.35fr 1fr; align-items:stretch; background:var(--ivory); }
+.auction-panel figure { position:relative; }
+.auction-panel picture { height:100%; }
+.auction-panel .prose { padding:clamp(2rem,3vw,3rem); align-self:center; }
+.auction-panel + .auction-panel { margin-top:2rem; }
+.auction-links .actions { justify-content:space-between; margin-top:1rem; }
+.consign { position:relative; }
+.consign .wrap { padding-block:var(--space); }
+.consign .heading { max-width:48%; }
+.consign h1,.contact h1,.buy h1 { font-size:clamp(2.35rem,3.8vw,4.25rem); }
+.consign .action { margin-top:1.75rem; }
+.consign figure { position:absolute; inset:0 0 0 51%; }
+.consign picture { height:100%; }
+.guide { padding-block:2.75rem 3rem; }
+.guide .steps { margin-top:1.4rem; }
+.closing { color:var(--bronze); margin-top:2.2rem; padding-top:1.5rem; border-top:1px solid var(--rule); text-align:center; font-weight:700; word-spacing:.22rem; font-size:.95rem; }
+.buy .guide { padding-bottom:0; }
+.buy .steps li { border:0; padding-top:0; }
+.buy .caption { margin-top:1.75rem; }
+
+
+
+
+.notice { max-width:48rem; padding-block:clamp(4rem,9vw,8rem); }
+.notice h1 { margin-block:1rem 2rem; }
+.notice p + p { margin-top:1rem; }
+.notice a { margin-top:2rem; }
+.contact.split { grid-template-areas:"title form" "photo form"; grid-template-rows:auto 1fr; align-items:start; gap:2rem 4.5vw; }
+.contact .heading { grid-area:title; margin:0; }
+.contact figure { grid-area:photo; }
+.contact picture { aspect-ratio:1.75; }
+.inquiry { grid-area:form; background:white; border:1px solid var(--rule); padding:clamp(1.5rem,2.6vw,2.8rem); min-width:0; }
+.inquiry > p:first-of-type { font-size:1rem; margin-top:.6rem; }
+.fields { margin-top:1.4rem; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+.fields > div:nth-child(n+3) { grid-column:1/-1; }
+.fields label { display:block; margin-bottom:.375rem; font-size:.875rem; font-weight:700; }
+.fields :is(input,select,textarea) { display:block; width:100%; min-width:0; min-height:2.85rem; border:1px solid #8b8377; background:white; padding:.65rem .8rem; font-size:1rem; line-height:1.45; }
+.fields textarea { resize:vertical; }
+.fields select { appearance:none; padding-right:2.4rem; background-image:url("/icons/caret-down.svg"); background-position:calc(100% - 1rem) center; background-size:1.05rem; background-repeat:no-repeat; }
+.fields :is(input,textarea)::placeholder { color:#6a635c; opacity:1; }
+.fields [aria-invalid=true] { border-color:#8b3122; }
+.fields .error { display:block; margin-top:.4rem; font-size:.875rem; color:#8b3122; }
+.inquiry a { text-decoration:underline; text-underline-offset:3px; color:var(--bronze); }
+.inquiry .action { margin-top:1.25rem; }
+.inquiry .preview-note { color:var(--bronze); }
+.inquiry [role=status]:not(:empty) { margin-top:.8rem; font-size:.95rem; }
+
+@media(max-width:1023px) {
+  .jewellery .gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; }
+  .jewellery .gallery section:first-child { grid-column:1/-1; }
+  .jewellery .gallery picture { height:auto; aspect-ratio:1.3; }
+  .jewellery .gallery section:first-child picture { aspect-ratio:2.15; }
+  .historical .split { grid-template-columns:.9fr 1.1fr; }
+  .historical picture { aspect-ratio:1.6; }
+  .auction-panel { grid-template-columns:1fr 1fr; }
+  .step-heading { gap:.75rem; }
+  .split { column-gap:2rem; }
+  .fields { grid-template-columns:1fr; }
+  .contact.split { grid-template-columns: .85fr 1.15fr; }
+  .consign h1,.contact h1,.buy h1 { white-space:normal; }
+}
+@media(max-width:899px) {
+  .split,.auction-panel,.historical .split,.contact.split { display:flex; flex-direction:column; gap:1.75rem; align-items:stretch; }
+  .historical .prose,.historical .prose p:first-child { margin-top:0; padding-top:0; }
+  .historical picture { aspect-ratio:1.66; }
+  .auction-panel { gap:0; }
+  .auction-panel figure { aspect-ratio:2.15; }
+  .auction-panel .prose { padding:2rem var(--gutter); align-self:stretch; }
+  .contact .heading { margin:0; }
+  .contact .inquiry { padding:1.5rem; }
+  .callout { align-items:flex-start; flex-direction:column; gap:1.2rem; }
+  .steps:not(.knowledge) { grid-template-columns:1fr; }
+  .steps p { max-width:none; }
+  .steps .step-heading { justify-content:flex-start; }
+  .steps.pillars .step-heading { display:flex; align-items:baseline; }
+  .pillars h2 { margin-top:0; }
+  .guide { padding-block:2.5rem; }
+
+  .consign .heading { max-width:100%; }
+  .consign figure { position:static; }
+  .consign picture { aspect-ratio:2; }
+  .steps li { padding-top:1.2rem; }
+  .steps p { margin-top:.55rem; }
+}
+@media(max-width:639px) {
+  .inner > .heading { margin-bottom:1.8rem; }
+  .contact .heading { margin-bottom:0; }
+  .inner { padding-bottom:2.5rem; }
+  .contact .inquiry { padding:1.25rem 1rem; }
+  .intro { margin-top:1rem; }
+  .jewellery .gallery { grid-template-columns:1fr; }
+  .jewellery .gallery section:first-child picture { aspect-ratio:1.5; }
+  .historical picture,.contact picture { aspect-ratio:1.45; }
+  .auction-links .actions { flex-direction:column; align-items:flex-start; gap:.25rem; }
+  .auction-panel .action,.inquiry .action,.historical .action,.callout .action { padding-inline:1.1rem; gap:.6rem; }
+  .auction-panel .action,.callout .action,.inquiry .action { width:100%; }
+  .buy .actions { gap:.65rem 1rem; }
+  .callout,.auction-links,.eras,.buy .guide { margin-top:2rem; }
+  .guide .steps { margin-top:1.5rem; }
+  .guide .closing { margin-top:1.5rem; }
+}

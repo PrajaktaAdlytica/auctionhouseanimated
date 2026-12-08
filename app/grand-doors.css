@@ -1,0 +1,572 @@
+/* A full-height, native scroll track only on direct entry to the home route. */
+#site {
+  background: var(--paper);
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+.journey {
+  flex: 1;
+}
+.journey:has(.entry:not([data-bypass])) {
+  overflow-anchor: none;
+  background: var(--velvet);
+}
+.journey:has(.entry:not([data-bypass]))::after {
+  content: "";
+  display: block;
+  height: 178svh;
+}
+.pin:has(.entry:not([data-bypass])) {
+  position: sticky;
+  top: 0;
+}
+.entry + #site .hero img {
+  animation: none;
+}
+.entry .theatre {
+  background: url("/images/doors.webp") center/cover;
+}
+.entry .theatre:has(#gate[style]) {
+  background: none;
+}
+@media (max-aspect-ratio: 1/1) {
+  .entry .theatre {
+    background-image: url("/images/doors-p.webp");
+  }
+}
+.entry #gate:not([style]) :is(.leaf, .threshold),
+.entry .theatre:not(:has(#gate[style])) .passage {
+  visibility: hidden;
+}
+.entry[data-bypass] {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce), (scripting: none), print {
+  .journey:has(.entry:not([data-bypass]))::after {
+    display: none;
+  }
+  .journey .pin:has(.entry) {
+    position: static;
+  }
+  .journey .entry {
+    display: none;
+  }
+}
+.entry {
+  background-color: var(--screen-back, #081910);
+  position: absolute;
+  inset: 0 0 auto;
+  height: 100svh;
+  z-index: 3;
+  isolation: isolate;
+  color: #fffaf1;
+  overflow: hidden;
+}
+.entry[hidden] {
+  display: none;
+}
+.theatre,
+.entry canvas,
+.surround,
+.threshold {
+  position: absolute;
+  inset: 0;
+}
+.theatre {
+  z-index: -1;
+  overflow: hidden;
+  perspective: 130svh;
+  perspective-origin: 50% 50%;
+}
+.entry::before {
+  position: absolute;
+  content: "";
+  pointer-events: none;
+  z-index: 0;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgb(1 7 4/0.74),
+    rgb(3 9 6/0.22) 12%,
+    transparent 25% 68%,
+    rgb(3 10 6/0.37) 81%,
+    rgb(3 9 6/0.84)
+  );
+  opacity: var(--titles, 1);
+}
+.entry :is(button, a):focus-visible {
+  outline: 2px solid #fff5e7;
+  outline-offset: 3px;
+}
+.wayfinding,
+.wayfinding nav,
+.wayfinding a,
+.wayfinding button,
+#enter {
+  display: flex;
+  align-items: center;
+}
+.wayfinding {
+  position: absolute;
+  inset: 0 4.3vw auto;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: clamp(0.7rem, 2.4vh, 2rem) 0;
+  color: #fffdf6;
+  font: 400 clamp(14px, 1.1vw, 18px) / 1.3 var(--sans);
+  letter-spacing: 0.025em;
+  text-shadow: 0 1px 8px #1119;
+}
+.wayfinding nav {
+  gap: clamp(1.5rem, 2.25vw, 2.85rem);
+}
+.wayfinding a,
+.wayfinding button {
+  min-height: 44px;
+  text-shadow: inherit;
+  letter-spacing: inherit;
+}
+.wayfinding a:hover,
+.wayfinding button:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.4em;
+}
+.wayfinding nav i {
+  display: block;
+  height: 1px;
+  width: 1.7rem;
+  background: currentColor;
+  opacity: 0.68;
+}
+#skip {
+  gap: 0.65rem;
+}
+#skip .arrow {
+  width: 1.2em;
+  height: 1.2em;
+}
+#enter {
+  position: absolute;
+  bottom: 4svh;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 400 clamp(1.1rem, 1.65vw, 1.7rem) / 1.1 var(--serif);
+  letter-spacing: 0.012em;
+  flex-direction: column;
+  gap: clamp(0.65rem, 1.4svh, 1.3rem);
+  padding: 0.45rem 1.3rem;
+  text-shadow: 0 1px 10px rgb(0 0 0/0.52);
+  white-space: nowrap;
+}
+#enter svg {
+  height: clamp(1.3rem, 3.7svh, 2rem);
+  color: var(--silk);
+  transition: transform 0.35s ease;
+}
+#enter:hover svg {
+  transform: translateY(5px);
+}
+.wayfinding,
+#enter {
+  opacity: var(--titles, 1);
+}
+/* Four fixed sections of the casing surround two full-depth hinged leaves. */
+#gate {
+  --door: url("/images/doors.webp");
+  --x: 29.3%;
+  --y: 0%;
+  --bottom: 92.7%;
+  width: max(100vw, 177.683svh);
+  height: max(56.28vw, 100svh);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(var(--step, 1));
+  perspective: var(--eye, 1800px);
+  transform-style: preserve-3d;
+}
+.surround {
+  background: var(--door) center/100% 100%;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 100%,
+    0 100%,
+    0 var(--y),
+    var(--x) var(--y),
+    var(--x) var(--bottom),
+    calc(100% - var(--x)) var(--bottom),
+    calc(100% - var(--x)) var(--y),
+    0 var(--y)
+  );
+}
+.leaf {
+  position: absolute;
+  top: var(--y);
+  width: calc(50.04% - var(--x));
+  height: calc(var(--bottom) - var(--y));
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+.leaf::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(90deg, #010905aa, transparent 85%);
+  opacity: var(--shade, 0);
+}
+.leaf::after {
+  position: absolute;
+  content: "";
+  top: 0;
+  bottom: 0;
+  width: clamp(6px, 1.35vw, 24px);
+  background: linear-gradient(90deg, #1b1e12, #585438 30%, #212012 48%, #0b120c);
+  transform-origin: left;
+  transform: rotateY(90deg);
+  left: 100%;
+}
+.leaf.right::after {
+  left: auto;
+  right: 100%;
+  transform-origin: right;
+  transform: rotateY(-90deg);
+}
+.leaf.left {
+  left: var(--x);
+  transform-origin: 0 50%;
+  transform: rotateY(calc(-1 * var(--swing, 0deg)));
+}
+.leaf.right {
+  right: var(--x);
+  transform-origin: 100% 50%;
+  transform: rotateY(var(--swing, 0deg));
+}
+.leaf.right::before {
+  transform: scaleX(-1);
+}
+.leaf {
+  background-image: var(--door);
+  background-size: var(--gw) var(--gh);
+  background-position: var(--bx) var(--by);
+  background-repeat: no-repeat;
+}
+.threshold {
+  top: var(--bottom);
+  height: 8%;
+  transform: translateZ(0.5px);
+  background: linear-gradient(#0008, transparent 60%);
+  opacity: var(--shade, 0);
+}
+.gold-brand {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  top: 30%;
+  width: 24%;
+  opacity: var(--signature, 1);
+  filter: drop-shadow(0 1px 2px #0d0c04a6);
+}
+.gold-brand .mark {
+  filter: brightness(0) saturate(100%) invert(95%) sepia(28%) saturate(578%) hue-rotate(313deg) brightness(100%)
+    contrast(96%);
+}
+.entry canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+@media (max-aspect-ratio: 1/1) {
+  #gate {
+    --door: url("/images/doors-p.webp");
+    --x: 19.9%;
+    --y: 21%;
+    --bottom: 79.7%;
+    width: max(100vw, 56.28svh);
+    height: max(177.683vw, 100svh);
+  }
+  .gold-brand {
+    top: 36%;
+    width: 42%;
+  }
+}
+@media (max-aspect-ratio: 1/1) and (max-width: 500px) {
+  .entry .theatre { background-image: url("/images/doors-mobile-828w.webp"); }
+  #gate { --door: url("/images/doors-mobile-828w.webp"); }
+}
+@media (max-width: 620px) {
+  .wayfinding {
+    inset-inline: 5.25vw;
+    padding-top: max(1rem, env(safe-area-inset-top));
+    font-size: clamp(0.75rem, 3.45vw, 0.94rem);
+    letter-spacing: 0.002em;
+  }
+  .wayfinding nav {
+    gap: 3.65vw;
+  }
+  .wayfinding nav i {
+    height: 12px;
+    width: 1px;
+    opacity: 0.58;
+  }
+  #skip {
+    gap: 0.35rem;
+  }
+  #skip .arrow {
+    display: none;
+  }
+  #enter {
+    font-size: 1.35rem;
+    bottom: 6svh;
+  }
+}
+@media (max-height: 480px) and (min-aspect-ratio: 1/1) {
+  .wayfinding {
+    padding-top: 0.25rem;
+  }
+  #enter {
+    font-size: 1rem;
+    bottom: 1.2svh;
+    gap: 0.25rem;
+  }
+  .gold-brand {
+    top: 35%;
+    width: 20%;
+  }
+}
+.wayfinding a {
+  gap: 0.64em;
+}
+.wayfinding a .house-icon {
+  color: var(--silk);
+  width: 1.32em;
+  height: 1.32em;
+}
+.wayfinding a:hover,
+.wayfinding button:hover {
+  text-decoration: none;
+  color: var(--silk);
+}
+.wayfinding a {
+  position: relative;
+}
+.wayfinding a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+}
+.wayfinding a:is(:hover, :focus-visible)::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wayfinding a::after {
+    transition: transform 0.42s ease;
+  }
+  .wayfinding a,
+  #skip {
+    transition: color 0.3s;
+  }
+  #skip:hover .arrow {
+    transform: translateX(4px);
+  }
+}
+@media (max-width: 520px) {
+  .wayfinding nav {
+    gap: 2.6vw;
+  }
+  .wayfinding a {
+    gap: 0.45em;
+  }
+  .wayfinding {
+    font-size: clamp(0.73rem, 3.27vw, 0.913rem);
+    inset-inline: 4.5vw;
+  }
+}
+@media (max-width: 379px) {
+  .wayfinding .house-icon {
+    display: none;
+  }
+}
+
+/* One track from the door jambs, across the salon, to the emerald. */
+.pin .entry {
+  background: transparent;
+}
+.passage,
+.room,
+.case,
+.lining-box,
+.falloff {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.passage {
+  background: #03130e;
+}
+.room .wall,
+.case::before,
+.stone,
+.glazing {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.room .wall {
+  background: url("/images/salon.webp") center/100% 100%;
+  width: 1672px;
+  height: 941px;
+  transform: var(--wall);
+}
+.room canvas {
+  visibility: hidden;
+}
+.room.live canvas {
+  visibility: visible;
+}
+.room.live .wall {
+  visibility: hidden;
+}
+.case::before {
+  content: "";
+  width: 702px;
+  height: 723px;
+  background: url("/images/vitrine.webp") -485px -76px/1672px 941px;
+  transform: var(--frame);
+}
+.lining-box {
+  background: linear-gradient(#02100b 25%, #03150f 60%, #061b14);
+  clip-path: var(--aperture, inset(50%));
+}
+.lining-box .stone {
+  display: block;
+  width: 1876px;
+  height: 838px;
+  max-width: none;
+  transform: var(--photo);
+  mask-image:
+    linear-gradient(90deg, transparent, #000 7%, #000 96%, transparent),
+    linear-gradient(180deg, transparent, #000 10%, #000 77%, transparent);
+  mask-composite: intersect;
+}
+.lining-box .glazing {
+  width: 702px;
+  height: 723px;
+  transform: var(--frame);
+  opacity: var(--glass, 1);
+  background:
+    radial-gradient(ellipse 50% 46% at 50% 7%, rgba(255, 229, 172, 0.28), transparent 70%),
+    linear-gradient(117deg, transparent 19%, rgba(255, 241, 211, 0.028) 24%, transparent 36%),
+    radial-gradient(ellipse 64% 57% at 50% 55%, transparent 48%, #010a0794 83%, #010704e8 100%);
+  box-shadow: inset 0 0 63px 24px #000b;
+}
+.falloff {
+  background:
+    radial-gradient(ellipse 77% 72% at 50% 51%, transparent 18%, rgb(2 9 6/0.22) 60%, rgb(1 7 5/0.82) 100%),
+    rgb(2 12 8/0.16);
+  opacity: var(--shade-room, 0.9);
+}
+#gate {
+  perspective-origin: 50% 50%;
+  transform: translate(-50%, -50%) scale(var(--step, 1));
+  will-change: transform;
+}
+#gate .leaf.left {
+  transform: rotateY(var(--swing, 0deg));
+}
+#gate .leaf.right {
+  transform: rotateY(calc(-1 * var(--swing, 0deg)));
+}
+#gate .leaf.left::after {
+  transform: rotateY(-90deg);
+  width: calc(var(--gw) * 0.0095);
+}
+#gate .leaf.right::after {
+  transform: rotateY(90deg);
+  width: calc(var(--gw) * 0.0095);
+}
+#gate .leaf::before {
+  background: linear-gradient(90deg, rgba(0, 6, 3, 0.74), rgba(1, 9, 6, 0.19) 80%, rgba(255, 200, 130, 0.085));
+}
+#gate .leaf {
+  will-change: transform;
+}
+#gate .surround {
+  transform: translateZ(0.01px);
+}
+#gate .threshold {
+  height: 4%;
+  background: linear-gradient(180deg, #1a0f05 0%, #ac8657 3%, #281608 6%, transparent 75%);
+}
+.pin .theatre {
+  perspective: none;
+}
+.pin .entry:not([hidden]) {
+  cursor: pointer;
+}
+.pin #site .hero-content {
+  transform: translateY(var(--rise, 0px));
+}
+.pin #site .header {
+  transform: translateY(var(--header-shift, 0px));
+}
+.pin #site:not([inert]) :is(.header, .hero-content) {
+  transform: none;
+}
+.pin .entry .wayfinding[inert] {
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  .lining-box .stone {
+    width: 1007px;
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  .room .wall {
+    background-image: url("/images/portrait.webp");
+    width: 941px;
+    height: 1672px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .passage {
+    display: none;
+  }
+  #gate,
+  #gate .leaf {
+    will-change: auto;
+  }
+}
+
+.lining-box .stone {
+  background-size: 100% 100%;
+}
+.entry .wayfinding:focus-within {
+  opacity: 1;
+}
+.entry .wayfinding nav[inert] {
+  visibility: hidden;
+}
+.entry .wayfinding:has(nav[inert]):not(:focus-within) {
+  pointer-events: none;
+}
+
+/* Load the room behind the doors when its geometry is ready. Before that the
+   visitor sees the closed doors and only the entrance artwork needs priority. */
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .entry:not([data-bypass]) .theatre:not(:has(#gate[style])) .room .wall,
+  .entry:not([data-bypass]) .theatre:not(:has(#gate[style])) .case::before,
+  .entry:not([hidden],[data-bypass]) + #site .house-portrait .salon-view {
+    background-image: none;
+  }
+}
